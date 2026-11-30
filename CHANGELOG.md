@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- **Region Legend (v13):** opens beside the scene controls instead of over the chat, and remembers where you last
+  dragged it (per user, across reloads). Its header menu has **Move back beside the controls** to reset it.
+
 ## 0.1.0
 
 First release. Tested on Foundry v14 (build 370). Written for v13 too, not yet tested there.

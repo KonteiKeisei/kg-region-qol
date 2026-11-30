@@ -6,6 +6,7 @@ import {
   importPresetsDialog, usePresetForNewRegions
 } from "./presets.mjs";
 import { RegionPresetManager } from "./preset-manager.mjs";
+import { installLegend, registerLegendSetting, resetLegendPosition } from "./legend.mjs";
 
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "presets", {
@@ -25,9 +26,12 @@ Hooks.once("init", () => {
     onChange: () => refreshBar()
   });
 
+  registerLegendSetting();
+
   installSticky();
   installClipboard();
   installArmedPresetHook();
+  installLegend();
 });
 
 Hooks.once("ready", () => {
@@ -36,6 +40,7 @@ Hooks.once("ready", () => {
       import: importPresetsDialog, save: savePresetDialog, useForNewRegions: usePresetForNewRegions},
     clipboard: {copy: copyRegions, paste: pasteWithPreview, has: hasClipboard, summary: clipboardSummary},
     sticky: {pin: pinRegion, unpin, pinned: pinnedRegion},
+    legend: {resetPosition: resetLegendPosition},
     openPresets: () => RegionPresetManager.open()
   };
   refreshBar();

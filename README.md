@@ -22,6 +22,11 @@ To start a new region, press **New region** in the bar, or press **Esc**.
 
 Turn it off per user in Configure Settings: *Keep the selected region as the drawing target*.
 
+## Region Legend stays where you put it (v13)
+
+The Region Legend opens beside the scene controls instead of over the chat. Drag it anywhere and it opens there
+next time, even after a reload. **Move back beside the controls** in its header menu resets it.
+
 ## Copy and paste regions between scenes
 
 Ctrl+C (or Ctrl+X) on the Regions layer works as before, and now also survives a scene change and a reload.
